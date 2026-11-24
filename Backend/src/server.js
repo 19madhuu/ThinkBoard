@@ -9,6 +9,11 @@ const app = express();
 const PORT = process.env.PORT || 3000
 
 connectDB();
+
+//middleware
+app.use(express.json());
+
+
 app.use("/api/notes", notesRoute);
 //app.use("/api/v1/products", productRouteV1);
 
