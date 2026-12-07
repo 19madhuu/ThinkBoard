@@ -30,7 +30,7 @@ export default function CreatePage() {
     }catch(error){
       console.log("Error creating note", error);
       
-      if(error.response.status === 429){
+      if(error.response?.status === 429){
         toast.error("Slow down! You're creaing notes too fast", {
           duration:4000,
           icon:"💀",
@@ -81,7 +81,7 @@ export default function CreatePage() {
 
                 <div className="card-actions justify-end">
                   <button type="submit" className="btn btn-primary" disabled={loading}>
-                    {loading ? "Creaing.." : "Create Note"}
+                    {loading ? "Creating.." : "Create Note"}
                   </button>
                 </div>
               </form>
